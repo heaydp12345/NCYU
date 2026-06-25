@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>國立嘉義大學 | 四校區真實比例俯視模型</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="回到首頁">
+          <span class="brand-mark">嘉</span>
+          <span>國立嘉義大學</span>
+        </a>
+        <div class="nav-links" aria-label="主選單">
+          <a href="#campus-map">輪廓模型</a>
+          <a href="#story">學校簡介</a>
+          <a href="#compare">校區比較</a>
+          <a href="#campuses">四校區</a>
+          <a href="#sources">資料來源</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="國立嘉義大學蘭潭校區空拍校園景色"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">National Chiayi University</p>
+          <h1 id="hero-title">國立嘉義大學</h1>
+          <p>
+            從農林與師範教育出發，嘉大現在是一所橫跨農學、理工、生命科學、師範、人文藝術、管理與獸醫的國立綜合大學。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#campus-map">看真實輪廓模型</a>
+            <a class="secondary-link" href="#campuses">瀏覽校區特色</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="學校重點">
+        <div>
+          <strong>2000</strong>
+          <span>兩校整合成立嘉大</span>
+        </div>
+        <div>
+          <strong>4</strong>
+          <span>蘭潭、民雄、新民、林森校區</span>
+        </div>
+        <div>
+          <strong>7</strong>
+          <span>跨領域學院配置</span>
+        </div>
+        <div>
+          <strong>283ha</strong>
+          <span>含校區、宿舍與實驗林場</span>
+        </div>
+      </section>
+
+      <section class="story-flow" aria-labelledby="flow-title">
+        <div class="section-copy">
+          <p class="eyebrow">Guided Story</p>
+          <h2 id="flow-title">從校史、校區分工到建築物用途</h2>
+        </div>
+        <div class="flow-steps">
+          <article class="flow-step" data-reveal>
+            <span>01</span>
+            <h3>兩條教育脈絡合成一所大學</h3>
+            <p>嘉大的形成同時連結農林技職教育與師範教育，因此校園不是單一集中式，而是依學院任務分布在不同校區。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span>02</span>
+            <h3>四個校區負責不同學習場景</h3>
+            <p>蘭潭偏向自然、農學、理工與生命科學；民雄承接師培、人文與藝術；新民靠近市區生活圈；林森偏向推廣與產學服務。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span>03</span>
+            <h3>模型呈現真實平面關係</h3>
+            <p>每個校區模型都使用公開地圖輪廓製作，保留道路、水域、綠地與建物相對位置，適合拿來理解校園空間配置。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span>04</span>
+            <h3>點擊建築物看用途</h3>
+            <p>進入模型後可直接點擊建築物，查看公開名稱、輪廓面積，以及依名稱與校區功能整理出的用途簡介。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="campus-map" class="model-section" aria-labelledby="model-title">
+        <div class="section-copy">
+          <p class="eyebrow">Interactive Campus Model</p>
+          <h2 id="model-title">四校區真實比例俯視模型</h2>
+          <p>
+            模型已製作成本機 SVG 檔案，使用 OpenStreetMap 公開資料中的建物輪廓、道路、水域、綠地與操場等圖層。視角為正北向俯視，保留真實平面比例與地物方向，不再產生假的高度、牆面或立體透視。可直接點擊模型中的建築物，查看該建築物的名稱、用途與簡介。
+          </p>
+        </div>
+
+        <div class="campus-switcher" role="tablist" aria-label="選擇校區">
+          <button class="active" type="button" role="tab" aria-selected="true" data-campus="lantan">蘭潭校區</button>
+          <button type="button" role="tab" aria-selected="false" data-campus="minxiong">民雄校區</button>
+          <button type="button" role="tab" aria-selected="false" data-campus="sinmin">新民校區</button>
+          <button type="button" role="tab" aria-selected="false" data-campus="linsen">林森校區</button>
+        </div>
+
+        <div class="model-layout">
+          <article class="model-card footprint-card">
+            <div class="footprint-toolbar" aria-label="模型控制">
+              <span id="model-status">已載入本機模型檔</span>
+              <a id="download-model" href="models/lantan.svg" download>下載此模型</a>
+            </div>
+            <div class="footprint-wrap" aria-label="依公開建物輪廓產生的真實比例俯視校區模型">
+              <div id="footprint-model" role="img" aria-label="蘭潭校區真實建物輪廓模型"></div>
+            </div>
+            <div class="model-note">
+              <span>輪廓來源：OpenStreetMap contributors</span>
+              <a id="map-link" href="https://www.openstreetmap.org/search?query=%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8%E8%98%AD%E6%BD%AD%E6%A0%A1%E5%8D%80" target="_blank" rel="noreferrer">查看原始地圖</a>
+            </div>
+          </article>
+
+          <aside class="campus-info" aria-live="polite">
+            <p class="campus-kicker" id="campus-kicker">Main Campus</p>
+            <h3 id="campus-name">蘭潭校區</h3>
+            <p id="campus-desc">
+              嘉大的校本部，位於嘉義市東區學府路，鄰近蘭潭水庫。農學院、理工學院與生命科學院設於此，校園面積也是四校區中最大。
+            </p>
+            <dl>
+              <div>
+                <dt>位置</dt>
+                <dd id="campus-location">嘉義市東區學府路300號</dd>
+              </div>
+              <div>
+                <dt>面積</dt>
+                <dd id="campus-area">115.86 公頃</dd>
+              </div>
+              <div>
+                <dt>主要學院 / 單位</dt>
+                <dd id="campus-colleges">農學院、理工學院、生命科學院</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section id="story" class="story-section" aria-labelledby="story-title">
+        <div class="story-copy">
+          <p class="eyebrow">About NCYU</p>
+          <h2 id="story-title">一所把嘉義山海城市感放進校園的綜合大學</h2>
+          <p>
+            國立嘉義大學由國立嘉義技術學院與國立嘉義師範學院於 2000 年整合成立。它的校史脈絡一邊連到農林教育，一邊連到師範教育，因此今天的校區配置也很有特色：自然與農業相關學院集中在蘭潭，師範與人文藝術在民雄，管理與獸醫在新民，推廣與產學服務則使用市區型的林森校區。
+          </p>
+        </div>
+        <div class="timeline" aria-label="校史時間軸">
+          <div class="timeline-item open" data-timeline-item>
+            <button type="button" aria-expanded="true">
+              <span>1919</span>
+              <strong>嘉義農林教育源流開始</strong>
+            </button>
+            <p>嘉義農林教育的歷史脈絡，後來成為嘉大農學、自然資源與實作場域的重要基礎。</p>
+          </div>
+          <div class="timeline-item" data-timeline-item>
+            <button type="button" aria-expanded="false">
+              <span>1957</span>
+              <strong>嘉義師範教育源流建立</strong>
+            </button>
+            <p>師範教育脈絡讓民雄校區承接教育、人文、藝術與師資培育相關學習場景。</p>
+          </div>
+          <div class="timeline-item" data-timeline-item>
+            <button type="button" aria-expanded="false">
+              <span>2000</span>
+              <strong>兩校整合為國立嘉義大學</strong>
+            </button>
+            <p>兩個教育系統整合後，形成今天一校四校區的配置，讓不同學院能在最適合的場域發展。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="compare" class="compare-section" aria-labelledby="compare-title">
+        <div class="section-copy">
+          <p class="eyebrow">Campus Comparison</p>
+          <h2 id="compare-title">四校區比較互動</h2>
+          <p>選擇一個校區，快速比較它的定位、主要學院、空間特色與適合觀察的重點。</p>
+        </div>
+        <div class="compare-shell">
+          <div class="compare-tabs" role="tablist" aria-label="選擇比較校區">
+            <button class="active" type="button" role="tab" aria-selected="true" data-compare="lantan">蘭潭校區</button>
+            <button type="button" role="tab" aria-selected="false" data-compare="minxiong">民雄校區</button>
+            <button type="button" role="tab" aria-selected="false" data-compare="sinmin">新民校區</button>
+            <button type="button" role="tab" aria-selected="false" data-compare="linsen">林森校區</button>
+          </div>
+          <article class="compare-panel" aria-live="polite">
+            <p class="campus-kicker" id="compare-kicker">Main Campus</p>
+            <h3 id="compare-name">蘭潭校區</h3>
+            <div class="compare-grid">
+              <div>
+                <span>定位</span>
+                <strong id="compare-role">校本部與自然科學、農學、理工核心</strong>
+              </div>
+              <div>
+                <span>主要學院</span>
+                <strong id="compare-colleges">農學院、理工學院、生命科學院</strong>
+              </div>
+              <div>
+                <span>空間特色</span>
+                <strong id="compare-space">最大校區，鄰近蘭潭水庫，綠地與實作場域多</strong>
+              </div>
+              <div>
+                <span>互動觀察</span>
+                <strong id="compare-focus">看農學、理工、宿舍與水域如何分布</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="campuses" class="campus-grid-section" aria-labelledby="campus-grid-title">
+        <div class="section-copy">
+          <p class="eyebrow">Campus Gallery</p>
+          <h2 id="campus-grid-title">四個校區，各有不同角色</h2>
+        </div>
+        <div class="campus-grid">
+          <article class="campus-card">
+            <img src="https://www.ncyu.edu.tw/NEWSITE/intro/Lantan%20campus/0V7A8749.JPG" alt="蘭潭校區校園空拍" />
+            <div>
+              <h3>蘭潭校區</h3>
+              <p>校本部與最大校區，連結蘭潭水庫、綠地、農學與理工生命科學場域。</p>
+            </div>
+          </article>
+          <article class="campus-card">
+            <img src="https://website.ncyu.edu.tw/secretary/ServerFile/Get/f889972c-fcd8-4a7d-ac04-2aa6087fd60d?nodeId=1762&sId=98821" alt="民雄校區校門" />
+            <div>
+              <h3>民雄校區</h3>
+              <p>師範學院與人文藝術學院所在地，校園有明顯的樹蔭與人文學習氣質。</p>
+            </div>
+          </article>
+          <article class="campus-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/NCYU%20Sinmin%20Campus030906.jpg" alt="新民校區入口" />
+            <div>
+              <h3>新民校區</h3>
+              <p>位於嘉義市西區，管理學院與獸醫學院在此，靠近市區生活圈。</p>
+            </div>
+          </article>
+          <article class="campus-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/%E5%98%89%E7%BE%A9%E5%B8%82%20%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8%E6%9E%97%E6%A3%AE%E6%A0%A1%E5%8D%80%20-%20panoramio.jpg" alt="林森校區入口" />
+            <div>
+              <h3>林森校區</h3>
+              <p>早期師範學校校址，現在承接產學營運、推廣教育與社區連結功能。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sources" class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">資料與圖片來源</h2>
+        <p>
+          校區資訊整理自國立嘉義大學官方英文入口校區頁面、國立嘉義大學秘書室校景花絮頁面，以及維基百科校區條目。模型由 OpenStreetMap 公開資料製作成本機 SVG 檔，包含可取得的建物輪廓、道路、水域、綠地與操場；模型呈現真實平面比例與方向，不推測官方未提供的高度、牆面、窗戶或材質。圖片優先使用嘉大官方網站與 Wikimedia Commons 可公開瀏覽圖片；作業展示用途仍建議保留本區來源說明。
+        </p>
+        <div class="source-links">
+          <a href="https://website.ncyu.edu.tw/ncyu_eng/Contents?nodeId=59087">嘉大官方：Lantan Campus</a>
+          <a href="https://website.ncyu.edu.tw/ncyu_eng/Contents?nodeId=60958">嘉大官方：Minsyong Campus</a>
+          <a href="https://website.ncyu.edu.tw/ncyu_eng/Contents?nodeId=60959">嘉大官方：Sinmin Campus</a>
+          <a href="https://website.ncyu.edu.tw/ncyu_eng/Contents?nodeId=60957">嘉大官方：Linsen Campus</a>
+          <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 授權與貢獻者</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="building-modal" id="building-modal" aria-hidden="true">
+      <div class="building-dialog" role="dialog" aria-modal="true" aria-labelledby="building-modal-title">
+        <button class="modal-close" id="modal-close" type="button" aria-label="關閉">×</button>
+        <p class="campus-kicker" id="building-modal-kicker">Building</p>
+        <h2 id="building-modal-title">建物名稱</h2>
+        <dl>
+          <div>
+            <dt>公開名稱狀態</dt>
+            <dd id="building-modal-name-state">-</dd>
+          </div>
+          <div>
+            <dt>OSM way id</dt>
+            <dd id="building-modal-osm">-</dd>
+          </div>
+          <div>
+            <dt>建物類型</dt>
+            <dd id="building-modal-kind">-</dd>
+          </div>
+          <div>
+            <dt>輪廓面積</dt>
+            <dd id="building-modal-area">-</dd>
+          </div>
+          <div>
+            <dt>用途簡介</dt>
+            <dd id="building-modal-use">-</dd>
+          </div>
+        </dl>
+        <p class="modal-note">
+          建物用途依公開名稱與校區功能判讀；若公開資料不足，僅標示可合理確認的通用用途。
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

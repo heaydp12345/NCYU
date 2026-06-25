@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-06-25T15:58:00.000Z",
+  "results": [
+    {
+      "campusKey": "lantan",
+      "campusName": "\u862d\u6f6d\u6821\u5340",
+      "relationCount": 1,
+      "missingCount": 0,
+      "relations": [
+        {
+          "id": 6183236,
+          "name": "\u98df\u54c1\u79d1\u5b78\u9928",
+          "building": "university",
+          "modeled": true,
+          "lat": null,
+          "lon": null
+        }
+      ],
+      "missing": []
+    },
+    {
+      "campusKey": "minxiong",
+      "campusName": "\u6c11\u96c4\u6821\u5340",
+      "relationCount": 1,
+      "missingCount": 0,
+      "relations": [
+        {
+          "id": 9498747,
+          "name": "\u6559\u80b2\u9928",
+          "building": "university",
+          "modeled": true,
+          "lat": 23.5449149,
+          "lon": 120.423749
+        }
+      ],
+      "missing": []
+    },
+    {
+      "campusKey": "sinmin",
+      "campusName": "\u65b0\u6c11\u6821\u5340",
+      "relationCount": 1,
+      "missingCount": 1,
+      "relations": [
+        {
+          "id": 9482112,
+          "name": "",
+          "building": "school",
+          "modeled": false,
+          "lat": 23.4647644,
+          "lon": 120.4395766
+        }
+      ],
+      "missing": [
+        {
+          "id": 9482112,
+          "name": "",
+          "building": "school",
+          "modeled": false,
+          "lat": 23.4647644,
+          "lon": 120.4395766
+        }
+      ]
+    },
+    {
+      "campusKey": "linsen",
+      "campusName": "\u6797\u68ee\u6821\u5340",
+      "relationCount": 0,
+      "missingCount": 0,
+      "relations": [],
+      "missing": []
+    }
+  ]
+}

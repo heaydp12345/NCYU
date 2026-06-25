@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-06-25T15:51:01.979Z",
+  "results": [
+    {
+      "campusKey": "lantan",
+      "campusName": "蘭潭校區",
+      "matchedAreaName": "國立嘉義大學蘭潭校區",
+      "aroundCount": 68,
+      "insideCount": 66,
+      "modeledCount": 48,
+      "possiblyMissingCount": 7,
+      "possiblyMissing": [
+        {
+          "id": 320332645,
+          "type": "way",
+          "name": "月影潭心",
+          "building": "yes",
+          "lat": 23.4658903,
+          "lon": 120.4808223
+        },
+        {
+          "id": 414180453,
+          "type": "way",
+          "name": "清水寺",
+          "building": "yes",
+          "lat": 23.4642724,
+          "lon": 120.4782912
+        },
+        {
+          "id": 473582121,
+          "type": "way",
+          "name": "嘉義市私立蘭潭家福護理之家(附設居家護理所)",
+          "building": "yes",
+          "lat": 23.4627731,
+          "lon": 120.4785821
+        },
+        {
+          "id": 669871525,
+          "type": "way",
+          "name": "裕民宮",
+          "building": "yes",
+          "lat": 23.4639477,
+          "lon": 120.4782808
+        },
+        {
+          "id": 1103148482,
+          "type": "way",
+          "name": "鹿野村韓國料理&火鍋-嘉義大學店",
+          "building": "yes",
+          "lat": 23.4617494,
+          "lon": 120.486626
+        },
+        {
+          "id": 1103148484,
+          "type": "way",
+          "name": "嘉義鹿寮鎮安宮 - 五府千歲",
+          "building": "temple",
+          "lat": 23.461759,
+          "lon": 120.4877159
+        },
+        {
+          "id": 1103148485,
+          "type": "way",
+          "name": "漢堡大師嘉義蘭潭店",
+          "building": "yes",
+          "lat": 23.462915,
+          "lon": 120.4843369
+        }
+      ],
+      "excludedCount": 0,
+      "outsideCount": 20,
+      "strictAuditAvailable": true,
+      "outsideNamed": [
+        {
+          "id": 320332645,
+          "name": "月影潭心",
+          "building": "yes",
+          "lat": 23.4658903,
+          "lon": 120.4808223
+        },
+        {
+          "id": 414180453,
+          "name": "清水寺",
+          "building": "yes",
+          "lat": 23.4642724,
+          "lon": 120.4782912
+        },
+        {
+          "id": 473582121,
+          "name": "嘉義市私立蘭潭家福護理之家(附設居家護理所)",
+          "building": "yes",
+          "lat": 23.4627731,
+          "lon": 120.4785821
+        },
+        {
+          "id": 669871525,
+          "name": "裕民宮",
+          "building": "yes",
+          "lat": 23.4639477,
+          "lon": 120.4782808
+        },
+        {
+          "id": 1103148482,
+          "name": "鹿野村韓國料理&火鍋-嘉義大學店",
+          "building": "yes",
+          "lat": 23.4617494,
+          "lon": 120.486626
+        },
+        {
+          "id": 1103148484,
+          "name": "嘉義鹿寮鎮安宮 - 五府千歲",
+          "building": "temple",
+          "lat": 23.461759,
+          "lon": 120.4877159
+        },
+        {
+          "id": 1103148485,
+          "name": "漢堡大師嘉義蘭潭店",
+          "building": "yes",
+          "lat": 23.462915,
+          "lon": 120.4843369
+        }
+      ],
+      "outsideUnnamedCount": 13
+    }
+  ]
+}

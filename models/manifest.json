@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-06-25T16:36:09.171Z",
+  "source": "OpenStreetMap building=* data via Overpass API",
+  "license": "OpenStreetMap contributors, ODbL 1.0",
+  "note": "Building footprints are public map data. Models are north-up plan views; no fake height or facade is generated.",
+  "campuses": {
+    "lantan": {
+      "name": "蘭潭校區",
+      "file": "models/lantan.svg",
+      "buildingCount": 49,
+      "sourceCount": 229,
+      "layerCounts": {
+        "buildings": 49,
+        "roads": 65,
+        "water": 7,
+        "green": 13,
+        "campus": 1
+      },
+      "generatedAt": "2026-06-25T16:04:46.134Z",
+      "center": {
+        "lat": 23.463706,
+        "lon": 120.482568
+      },
+      "radiusMeters": 750
+    },
+    "minxiong": {
+      "name": "民雄校區",
+      "file": "models/minxiong.svg",
+      "buildingCount": 21,
+      "sourceCount": 121,
+      "layerCounts": {
+        "buildings": 21,
+        "roads": 15,
+        "water": 1,
+        "green": 2,
+        "campus": 0
+      },
+      "generatedAt": "2026-06-25T16:28:23.868Z",
+      "center": {
+        "lat": 23.5429464,
+        "lon": 120.4257863
+      },
+      "radiusMeters": 650
+    },
+    "sinmin": {
+      "name": "新民校區",
+      "file": "models/sinmin.svg",
+      "buildingCount": 6,
+      "sourceCount": 104,
+      "layerCounts": {
+        "buildings": 6,
+        "roads": 9,
+        "water": 1,
+        "green": 8,
+        "campus": 1
+      },
+      "generatedAt": "2026-06-25T16:36:18.507Z",
+      "center": {
+        "lat": 23.4636418,
+        "lon": 120.4427108
+      },
+      "radiusMeters": 350
+    },
+    "linsen": {
+      "name": "林森校區",
+      "file": "models/linsen.svg",
+      "buildingCount": 11,
+      "sourceCount": 79,
+      "layerCounts": {
+        "buildings": 11,
+        "roads": 2,
+        "water": 0,
+        "green": 1,
+        "campus": 1
+      },
+      "generatedAt": "2026-06-25T16:36:22.698Z",
+      "center": {
+        "lat": 23.4881835,
+        "lon": 120.4587688
+      },
+      "radiusMeters": 280
+    }
+  }
+}

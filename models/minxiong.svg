@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+<title id="title">民雄校區真實比例俯視建物模型</title>
+<desc id="desc">依 OpenStreetMap 公開資料產生的北向俯視 SVG 模型，包含建物輪廓、道路、水域與綠地等可取得地物。此檔保留真實平面比例與方向，不估算假立面或假高度。Generated 2026-06-25T16:30:34.148Z.</desc>
+<defs><style>
+    .ground{fill:#dfe8d5;stroke:#8ea887;stroke-width:2}
+    .grid{fill:url(#grid)}
+    .campus{fill:#edf4e6;stroke:#5f8a5d;stroke-width:2;stroke-dasharray:7 5}
+    .green{fill:#9dc985;stroke:#67945d;stroke-width:1.2;opacity:.86}
+    .pitch{fill:#78b970;stroke:#4d884d;stroke-width:1.2}
+    .water-shore{fill:none;stroke:#d9ece8;stroke-width:7;stroke-linejoin:round;opacity:.9}
+    .map-water{fill:#62b7d1;stroke:#156d85;stroke-width:2.2;opacity:1}
+    .water-line{fill:none;stroke:#5aaac0;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .road-glow{fill:none;stroke:#b8a988;stroke-width:12;stroke-linecap:round;stroke-linejoin:round;opacity:.45;filter:url(#soften)}
+    .road{fill:none;stroke:#f7f3e8;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+    .path{fill:none;stroke:#f8f3df;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .building{fill:#f0dfbf;stroke:#6f6557;stroke-width:1.5}
+    .building-group{cursor:pointer}
+    .building-group:hover .building{fill:#ffe2a3;stroke:#183129;stroke-width:2.4}
+    .large{fill:#e6c18f}
+    .medium{fill:#ebd2a7}
+    .small{fill:#f3e7cf}
+    .building-name{fill:#183129;paint-order:stroke;stroke:rgba(255,255,255,.88);stroke-width:2;font:800 10px sans-serif;pointer-events:none}
+    .water-name{fill:#15566b;paint-order:stroke;stroke:rgba(255,255,255,.78);stroke-width:2;font:800 10px sans-serif;pointer-events:none}
+    .shadow{fill:#26382f;opacity:.12}
+    .label{fill:#183129;font:900 24px sans-serif}
+    .note{fill:#183129;font:700 14px sans-serif}
+    .north{fill:#183129;font:900 18px sans-serif}
+  </style><filter id="soften" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.6"/></filter><clipPath id="mapClip"><rect x="48" y="92" width="864" height="478" rx="14"/></clipPath><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="rgba(24,49,41,.08)" stroke-width="1"/></pattern></defs>
+<rect class="ground" x="48" y="92" width="864" height="478" rx="14"/>
+<rect class="grid" x="48" y="92" width="864" height="478" rx="14"/>
+<g clip-path="url(#mapClip)">
+<polygon class="pitch" points="767.9,450.1 765.7,478.9 807.1,482.0 809.4,453.2 767.9,450.1"/>
+<polygon class="pitch" points="805.0,538.1 800.1,580.7 822.9,583.3 827.8,540.7 805.0,538.1"/>
+<polygon class="water-shore" data-osm-id="545125593" points="130.0,115.0 122.7,134.6 124.2,147.0 125.5,157.0 136.5,181.3 165.1,192.9 187.0,198.9 197.6,213.9 211.1,234.1 248.1,240.9 277.5,234.9 280.5,216.9 269.2,199.7 252.5,187.1 240.1,188.0 219.7,187.6 208.9,191.4 197.6,188.4 192.0,182.5 197.0,167.0 197.0,153.6 199.5,143.4 192.9,132.6 175.4,127.5 153.0,113.5 143.6,112.0 130.0,115.0"/>
+<polygon class="map-water" data-osm-id="545125593" points="130.0,115.0 122.7,134.6 124.2,147.0 125.5,157.0 136.5,181.3 165.1,192.9 187.0,198.9 197.6,213.9 211.1,234.1 248.1,240.9 277.5,234.9 280.5,216.9 269.2,199.7 252.5,187.1 240.1,188.0 219.7,187.6 208.9,191.4 197.6,188.4 192.0,182.5 197.0,167.0 197.0,153.6 199.5,143.4 192.9,132.6 175.4,127.5 153.0,113.5 143.6,112.0 130.0,115.0"/>
+<text class="water-name" x="191.6" y="172.5" text-anchor="middle">鵝湖</text>
+<polyline class="road-glow" points="501.8,624.6 530.3,592.0 542.2,534.2 544.3,522.8 549.2,491.3 546.5,456.4"/>
+<polyline class="road" points="501.8,624.6 530.3,592.0 542.2,534.2 544.3,522.8 549.2,491.3 546.5,456.4"/>
+<polyline class="road-glow" points="538.5,454.7 542.3,456.2 546.5,456.4 550.2,455.3 553.4,453.1 555.7,450.0 556.9,446.3 556.9,442.4 555.7,438.8 553.3,435.7 550.1,433.5 546.4,432.4 542.5,432.5 538.6,434.0 535.5,436.6 533.4,440.2 532.7,444.3 533.0,446.3 533.3,448.4 535.3,452.0 538.5,454.7"/>
+<polyline class="road" points="538.5,454.7 542.3,456.2 546.5,456.4 550.2,455.3 553.4,453.1 555.7,450.0 556.9,446.3 556.9,442.4 555.7,438.8 553.3,435.7 550.1,433.5 546.4,432.4 542.5,432.5 538.6,434.0 535.5,436.6 533.4,440.2 532.7,444.3 533.0,446.3 533.3,448.4 535.3,452.0 538.5,454.7"/>
+<polyline class="road-glow" points="598.3,435.4 602.3,472.4 814.3,490.3 817.0,459.0"/>
+<polyline class="road" points="598.3,435.4 602.3,472.4 814.3,490.3 817.0,459.0"/>
+<polyline class="road-glow" points="598.3,435.4 594.9,399.0 593.0,378.8 591.6,362.8 587.7,353.5 584.1,348.6 582.7,342.1 583.4,337.9 584.5,332.2 582.0,316.6 577.9,282.7 576.9,274.0 574.3,251.4 572.2,233.2 479.7,240.2 464.9,244.3 457.8,246.0 444.8,249.5"/>
+<polyline class="road" points="598.3,435.4 594.9,399.0 593.0,378.8 591.6,362.8 587.7,353.5 584.1,348.6 582.7,342.1 583.4,337.9 584.5,332.2 582.0,316.6 577.9,282.7 576.9,274.0 574.3,251.4 572.2,233.2 479.7,240.2 464.9,244.3 457.8,246.0 444.8,249.5"/>
+<polyline class="road-glow" points="568.5,320.5 582.0,316.6 593.1,304.3 605.8,290.2"/>
+<polyline class="road" points="568.5,320.5 582.0,316.6 593.1,304.3 605.8,290.2"/>
+<polyline class="road-glow" points="619.9,274.6 618.9,252.5 618.5,240.1 617.3,235.1 614.3,232.9 608.6,232.9 603.8,234.9 602.2,238.3 605.8,290.2"/>
+<polyline class="road" points="619.9,274.6 618.9,252.5 618.5,240.1 617.3,235.1 614.3,232.9 608.6,232.9 603.8,234.9 602.2,238.3 605.8,290.2"/>
+<polyline class="road-glow" points="591.6,362.8 605.3,364.1 611.3,369.1 612.7,376.7 613.1,389.2 610.4,395.5 602.6,398.6 594.9,399.0"/>
+<polyline class="road" points="591.6,362.8 605.3,364.1 611.3,369.1 612.7,376.7 613.1,389.2 610.4,395.5 602.6,398.6 594.9,399.0"/>
+<polyline class="path" points="539.6,344.3 538.3,342.9 536.6,342.0 534.7,341.6 532.8,341.8 531.0,342.6 529.6,343.9 528.6,345.5 528.2,347.4 528.4,349.3 529.2,351.1 530.5,352.6 532.2,353.5 534.1,353.9 536.1,353.7 537.8,352.9 539.3,351.6 540.2,349.9 540.6,348.0 540.4,346.1 539.6,344.3"/>
+<polyline class="road-glow" points="455.5,456.3 452.1,456.7 382.3,464.8 322.3,471.9 299.6,474.5"/>
+<polyline class="road" points="455.5,456.3 452.1,456.7 382.3,464.8 322.3,471.9 299.6,474.5"/>
+<polyline class="road-glow" points="299.6,474.5 297.7,468.3 293.6,463.0 258.4,435.4 253.2,433.5 247.7,433.5 243.6,435.7 242.3,441.1 244.3,446.0 282.6,475.4 289.9,475.4 299.6,474.5"/>
+<polyline class="road" points="299.6,474.5 297.7,468.3 293.6,463.0 258.4,435.4 253.2,433.5 247.7,433.5 243.6,435.7 242.3,441.1 244.3,446.0 282.6,475.4 289.9,475.4 299.6,474.5"/>
+<polyline class="road-glow" points="382.3,464.8 377.0,430.9 346.5,406.3 313.9,410.7"/>
+<polyline class="road" points="382.3,464.8 377.0,430.9 346.5,406.3 313.9,410.7"/>
+<polyline class="path" points="464.9,244.3 471.3,287.3 477.4,355.2 483.9,393.7 490.6,437.0 511.3,449.1"/>
+<polyline class="road-glow" points="542.2,534.2 686.1,554.3 702.8,541.5 737.1,543.5"/>
+<polyline class="road" points="542.2,534.2 686.1,554.3 702.8,541.5 737.1,543.5"/>
+<polyline class="road-glow" points="672.7,391.0 672.7,372.8 610.0,334.6 604.4,327.2 604.8,318.8 616.3,303.4 636.4,276.4 636.2,224.7 880.1,151.2"/>
+<polyline class="road" points="672.7,391.0 672.7,372.8 610.0,334.6 604.4,327.2 604.8,318.8 616.3,303.4 636.4,276.4 636.2,224.7 880.1,151.2"/>
+<polyline class="road-glow" points="164.7,336.5 135.5,326.7 121.8,321.5 65.3,323.2 41.1,324.3 33.4,246.7"/>
+<polyline class="road" points="164.7,336.5 135.5,326.7 121.8,321.5 65.3,323.2 41.1,324.3 33.4,246.7"/>
+<g class="building-group" tabindex="0" role="button" data-osm-id="9498747" data-name="教育館" data-has-real-name="true" data-kind="university" data-area="1525">
+<title>教育館</title>
+<polygon class="shadow" points="477.9,254.8 480.0,274.2 516.2,270.3 519.0,272.1 522.5,272.4 525.2,271.4 527.7,269.1 564.0,264.6 561.3,245.4 525.9,250.1 523.8,249.1 521.8,248.2 520.1,248.0 518.5,248.3 516.5,249.6 514.5,251.0 477.9,254.8"/>
+<polygon class="building medium" points="474.9,250.8 477.0,270.2 513.2,266.3 516.0,268.1 519.5,268.4 522.2,267.4 524.7,265.1 561.0,260.6 558.3,241.4 522.9,246.1 520.8,245.1 518.8,244.2 517.1,244.0 515.5,244.3 513.5,245.6 511.5,247.0 474.9,250.8"/>
+<text class="building-name" x="515.4" y="254.4" text-anchor="middle">教育館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611859" data-name="創意樓" data-has-real-name="true" data-kind="university" data-area="1633">
+<title>創意樓</title>
+<polygon class="shadow" points="320.3,279.7 322.2,292.3 352.0,288.0 354.7,306.4 332.5,309.7 334.5,323.1 383.9,315.9 382.1,303.7 374.4,304.8 371.8,287.1 379.4,286.0 377.2,271.4 320.3,279.7"/>
+<polygon class="building medium" points="317.3,275.7 319.2,288.3 349.0,284.0 351.7,302.4 329.5,305.7 331.5,319.1 380.9,311.9 379.1,299.7 371.4,300.8 368.8,283.1 376.4,282.0 374.2,267.4 317.3,275.7"/>
+<text class="building-name" x="351.3" y="292.0" text-anchor="middle">創意樓</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611856" data-name="新藝樓" data-has-real-name="true" data-kind="university" data-area="457">
+<title>新藝樓</title>
+<polygon class="shadow" points="194.5,299.6 195.6,309.6 214.9,307.4 215.8,315.3 224.4,314.2 223.5,306.8 240.6,304.8 239.4,294.4 212.3,297.5 213.1,304.4 208.7,304.9 207.9,298.1 194.5,299.6"/>
+<polygon class="building small" points="191.5,295.6 192.6,305.6 211.9,303.4 212.8,311.3 221.4,310.2 220.5,302.8 237.6,300.8 236.4,290.4 209.3,293.5 210.1,300.4 205.7,300.9 204.9,294.1 191.5,295.6"/>
+<text class="building-name" x="211.2" y="300.4" text-anchor="middle">新藝樓</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611853" data-name="藝術館" data-has-real-name="true" data-kind="university" data-area="714">
+<title>藝術館</title>
+<polygon class="shadow" points="212.0,315.8 213.8,328.8 228.5,326.8 229.1,331.6 234.1,330.9 233.4,326.1 270.8,320.9 269.0,307.9 224.4,314.2 215.8,315.3 212.0,315.8"/>
+<polygon class="building small" points="209.0,311.8 210.8,324.8 225.5,322.8 226.1,327.6 231.1,326.9 230.4,322.1 267.8,316.9 266.0,303.9 221.4,310.2 212.8,311.3 209.0,311.8"/>
+<text class="building-name" x="228.2" y="317.3" text-anchor="middle">藝術館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611818" data-name="國立嘉義大學民雄圖書館" data-has-real-name="true" data-kind="university" data-area="3116">
+<title>國立嘉義大學民雄圖書館</title>
+<polygon class="shadow" points="486.6,298.5 491.8,341.1 510.5,338.8 511.4,346.8 544.7,342.8 543.7,334.2 564.5,331.7 559.4,289.8 486.6,298.5"/>
+<polygon class="building medium" points="483.6,294.5 488.8,337.1 507.5,334.8 508.4,342.8 541.7,338.8 540.7,330.2 561.5,327.7 556.4,285.8 483.6,294.5"/>
+<text class="building-name" x="519.1" y="320.7" text-anchor="middle">國立嘉義大學民雄圖書館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611852" data-name="文薈廳" data-has-real-name="true" data-kind="university" data-area="793">
+<title>文薈廳</title>
+<polygon class="shadow" points="188.8,345.1 190.7,362.6 224.7,358.2 224.7,357.6 226.0,359.1 227.9,360.3 233.2,361.4 236.4,359.9 238.6,358.1 239.5,356.2 239.7,353.4 239.1,349.8 238.4,345.7 236.3,343.0 234.3,341.1 230.5,340.3 226.7,342.3 224.7,345.1 224.2,341.2 188.8,345.1"/>
+<polygon class="building small" points="185.8,341.1 187.7,358.6 221.7,354.2 221.7,353.6 223.0,355.1 224.9,356.3 230.2,357.4 233.4,355.9 235.6,354.1 236.5,352.2 236.7,349.4 236.1,345.8 235.4,341.7 233.3,339.0 231.3,337.1 227.5,336.3 223.7,338.3 221.7,341.1 221.2,337.2 185.8,341.1"/>
+<text class="building-name" x="222.7" y="347.3" text-anchor="middle">文薈廳</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611819" data-name="初等教育館" data-has-real-name="true" data-kind="university" data-area="1088">
+<title>初等教育館</title>
+<polygon class="shadow" points="496.9,367.4 498.8,380.4 588.1,368.0 586.3,355.0 496.9,367.4"/>
+<polygon class="building medium" points="493.9,363.4 495.8,376.4 585.1,364.0 583.3,351.0 493.9,363.4"/>
+<text class="building-name" x="530.4" y="363.6" text-anchor="middle">初等教育館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611849" data-name="音樂館" data-has-real-name="true" data-kind="university" data-area="699">
+<title>音樂館</title>
+<polygon class="shadow" points="221.8,366.5 224.3,381.4 274.0,373.4 271.5,358.4 221.8,366.5"/>
+<polygon class="building small" points="218.8,362.5 221.3,377.4 271.0,369.4 268.5,354.4 218.8,362.5"/>
+<text class="building-name" x="239.7" y="365.2" text-anchor="middle">音樂館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611850" data-name="社團教室" data-has-real-name="true" data-kind="university" data-area="377">
+<title>社團教室</title>
+<polygon class="shadow" points="189.4,369.5 191.9,386.1 216.1,382.6 213.7,366.0 189.4,369.5"/>
+<polygon class="building small" points="186.4,365.5 188.9,382.1 213.1,378.6 210.7,362.0 186.4,365.5"/>
+<text class="building-name" x="197.1" y="370.7" text-anchor="middle">社團教室</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611862" data-name="大學館" data-has-real-name="true" data-kind="university" data-area="5890">
+<title>大學館</title>
+<polygon class="shadow" points="336.2,349.2 340.1,383.2 347.6,382.3 349.5,398.7 366.1,412.9 380.7,411.1 381.9,420.5 388.1,419.8 388.9,426.9 399.8,425.6 399.3,421.5 411.3,420.1 411.8,424.7 422.2,423.5 421.6,418.6 428.1,417.9 425.9,399.6 421.2,400.1 418.3,375.7 426.1,374.8 424.3,359.7 429.9,359.0 427.9,341.9 422.2,342.6 421.8,339.3 416.2,339.9 415.3,332.7 348.4,340.3 349.3,347.7 336.2,349.2"/>
+<polygon class="building medium" points="333.2,345.2 337.1,379.2 344.6,378.3 346.5,394.7 363.1,408.9 377.7,407.1 378.9,416.5 385.1,415.8 385.9,422.9 396.8,421.6 396.3,417.5 408.3,416.1 408.8,420.7 419.2,419.5 418.6,414.6 425.1,413.9 422.9,395.6 418.2,396.1 415.3,371.7 423.1,370.8 421.3,355.7 426.9,355.0 424.9,337.9 419.2,338.6 418.8,335.3 413.2,335.9 412.3,328.7 345.4,336.3 346.3,343.7 333.2,345.2"/>
+<text class="building-name" x="392.2" y="381.3" text-anchor="middle">大學館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611820" data-name="行政大樓" data-has-real-name="true" data-kind="university" data-area="1583">
+<title>行政大樓</title>
+<polygon class="shadow" points="500.7,402.9 502.7,417.5 534.2,413.3 536.6,430.6 560.4,427.4 558.0,410.0 590.8,405.5 588.8,391.1 500.7,402.9"/>
+<polygon class="building medium" points="497.7,398.9 499.7,413.5 531.2,409.3 533.6,426.6 557.4,423.4 555.0,406.0 587.8,401.5 585.8,387.1 497.7,398.9"/>
+<text class="building-name" x="538.4" y="407.2" text-anchor="middle">行政大樓</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611811" data-name="樂育堂" data-has-real-name="true" data-kind="university" data-area="2740">
+<title>樂育堂</title>
+<polygon class="shadow" points="709.5,403.9 706.8,438.0 717.1,438.8 716.6,444.8 707.2,444.1 705.9,460.0 759.4,464.2 760.6,448.8 751.0,448.0 751.4,442.2 762.7,443.0 765.4,408.2 709.5,403.9"/>
+<polygon class="building medium" points="706.5,399.9 703.8,434.0 714.1,434.8 713.6,440.8 704.2,440.1 702.9,456.0 756.4,460.2 757.6,444.8 748.0,444.0 748.4,438.2 759.7,439.0 762.4,404.2 706.5,399.9"/>
+<text class="building-name" x="729.5" y="433.5" text-anchor="middle">樂育堂</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611841" data-name="科學館" data-has-real-name="true" data-kind="university" data-area="1103">
+<title>科學館</title>
+<polygon class="shadow" points="405.6,475.0 408.1,493.0 421.9,491.2 421.5,488.5 432.6,487.0 434.0,497.4 446.1,495.8 444.8,485.9 454.6,484.6 455.0,487.2 468.9,485.3 466.3,466.6 442.1,469.9 441.7,467.3 430.5,468.8 430.9,471.5 405.6,475.0"/>
+<polygon class="building medium" points="402.6,471.0 405.1,489.0 418.9,487.2 418.5,484.5 429.6,483.0 431.0,493.4 443.1,491.8 441.8,481.9 451.6,480.6 452.0,483.2 465.9,481.3 463.3,462.6 439.1,465.9 438.7,463.3 427.5,464.8 427.9,467.5 402.6,471.0"/>
+<text class="building-name" x="432.9" y="477.8" text-anchor="middle">科學館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611843" data-name="人文館" data-has-real-name="true" data-kind="university" data-area="1198">
+<title>人文館</title>
+<polygon class="shadow" points="303.6,487.1 305.5,503.1 316.3,501.8 316.1,499.8 383.2,491.9 383.4,494.1 394.9,492.7 393.0,476.7 303.6,487.1"/>
+<polygon class="building medium" points="300.6,483.1 302.5,499.1 313.3,497.8 313.1,495.8 380.2,487.9 380.4,490.1 391.9,488.7 390.0,472.7 300.6,483.1"/>
+<text class="building-name" x="341.4" y="488.7" text-anchor="middle">人文館</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611827" data-name="司令台" data-has-real-name="true" data-kind="university" data-area="836">
+<title>司令台</title>
+<polygon class="shadow" points="840.3,463.7 833.7,538.4 823.5,537.6 824.9,521.8 821.6,521.5 825.5,477.6 828.7,477.8 830.0,462.8 840.3,463.7"/>
+<polygon class="building small" points="837.3,459.7 830.7,534.4 820.5,533.6 821.9,517.8 818.6,517.5 822.5,473.6 825.7,473.8 827.0,458.8 837.3,459.7"/>
+<text class="building-name" x="826.8" y="492.1" text-anchor="middle">司令台</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611821" data-name="綠園一舍" data-has-real-name="true" data-kind="dormitory" data-area="1215">
+<title>綠園一舍</title>
+<polygon class="shadow" points="594.0,488.7 591.3,513.1 644.9,519.1 647.7,494.7 594.0,488.7"/>
+<polygon class="building medium" points="591.0,484.7 588.3,509.1 641.9,515.1 644.7,490.7 591.0,484.7"/>
+<text class="building-name" x="611.4" y="496.9" text-anchor="middle">綠園一舍</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611823" data-name="餐廳" data-has-real-name="true" data-kind="university" data-area="807">
+<title>餐廳</title>
+<polygon class="shadow" points="657.4,494.7 654.2,530.2 678.8,532.4 682.0,496.9 657.4,494.7"/>
+<polygon class="building small" points="654.4,490.7 651.2,526.2 675.8,528.4 679.0,492.9 654.4,490.7"/>
+<text class="building-name" x="663.0" y="505.8" text-anchor="middle">餐廳</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611822" data-name="綠園二舍" data-has-real-name="true" data-kind="dormitory" data-area="1242">
+<title>綠園二舍</title>
+<polygon class="shadow" points="692.6,499.8 690.7,524.8 744.5,528.8 746.4,503.8 692.6,499.8"/>
+<polygon class="building medium" points="689.6,495.8 687.7,520.8 741.5,524.8 743.4,499.8 689.6,495.8"/>
+<text class="building-name" x="710.3" y="507.4" text-anchor="middle">綠園二舍</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611844" data-name="學而園" data-has-real-name="true" data-kind="university" data-area="673">
+<title>學而園</title>
+<polygon class="shadow" points="341.3,531.3 341.7,541.9 363.0,541.2 363.2,545.5 384.6,544.8 384.3,535.2 392.9,535.0 392.2,511.7 380.6,512.1 381.3,533.5 363.2,534.1 363.1,530.7 341.3,531.3"/>
+<polygon class="building small" points="338.3,527.3 338.7,537.9 360.0,537.2 360.2,541.5 381.6,540.8 381.3,531.2 389.9,531.0 389.2,507.7 377.6,508.1 378.3,529.5 360.2,530.1 360.1,526.7 338.3,527.3"/>
+<text class="building-name" x="365.7" y="528.9" text-anchor="middle">學而園</text>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611865" data-name="警衛室" data-has-real-name="true" data-kind="university" data-area="98">
+<title>警衛室</title>
+<polygon class="shadow" points="522.0,534.7 519.9,544.8 530.0,547.0 532.2,536.9 522.0,534.7"/>
+<polygon class="building small" points="519.0,530.7 516.9,540.8 527.0,543.0 529.2,532.9 519.0,530.7"/>
+</g>
+<g class="building-group" tabindex="0" role="button" data-osm-id="684611826" data-name="學人宿舍" data-has-real-name="true" data-kind="dormitory" data-area="332">
+<title>學人宿舍</title>
+<polygon class="shadow" points="711.4,550.6 710.6,564.5 736.7,566.0 737.5,552.1 711.4,550.6"/>
+<polygon class="building small" points="708.4,546.6 707.6,560.5 733.7,562.0 734.5,548.1 708.4,546.6"/>
+<text class="building-name" x="718.5" y="552.8" text-anchor="middle">學人宿舍</text>
+</g>
+</g>
+<text class="label" x="80" y="78">民雄校區 - 北向真實比例俯視模型</text>
+<text class="north" x="850" y="78">N ↑</text>
+<text class="note" x="80" y="598">OpenStreetMap contributors | 21 buildings + roads / water / green areas | no fake height or facade</text>
+</svg>
